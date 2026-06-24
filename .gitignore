@@ -1,0 +1,18 @@
+logcat_temp.txt
+logcat_temp2.txt
+*.log
+
+# Large AI Model Files & Artifacts
+*.litertlm
+*.safetensors
+*.bin
+*.tar.gz
+*.jks
+*.cer
+tokenizer.json
+
+# Android Build & Local Files
+.gradle/
+.kotlin/
+**/build/
+**/local.properties
